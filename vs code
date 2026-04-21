@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VS Code AI Workflow</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      margin: 40px;
+    }
+    h1 {
+      color: #007acc;
+    }
+    ol {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    li {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <h1>11-Step AI Workflow for VS Code Releases</h1>
+  <ol>
+    <li>Collect GitHub issues</li>
+    <li>Classify and triage</li>
+    <li>Assign ownership</li>
+    <li>Generate code suggestions</li>
+    <li>Run automated tests</li>
+    <li>AI-assisted code review</li>
+    <li>Draft release notes</li>
+    <li>Validate documentation</li>
+    <li>Summarize team meetings</li>
+    <li>Track action items</li>
+    <li>Ship weekly release</li>
+  </ol>
+</body>
+</html>
